@@ -1,0 +1,38 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(135deg, #0a0a0b 0%, #1a1a2e 100%);
+  color: #fafafa;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container { text-align: center; padding: 2rem; max-width: 600px; }
+h1 { font-size: 2.5rem; margin-bottom: 2rem; }
+.wisdom-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.quote { font-size: 1.25rem; line-height: 1.6; margin-bottom: 1rem; }
+.attribution { color: #71717a; font-style: italic; }
+button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover { background: #2563eb; }
+.footer { margin-top: 2rem; color: #71717a; font-size: 0.9rem; }
+.footer a { color: #3b82f6; text-decoration: none; }
